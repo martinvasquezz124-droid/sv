@@ -1,0 +1,30 @@
+[17:55:47.933][INFO]: Successfully identified and loaded plugin crafttweaker:builtin
+[17:55:47.939][INFO]: Successfully identified and loaded plugin crafttweaker:builtin_forge
+[17:55:47.949][INFO]: Successfully identified and loaded plugin mekanism:crt_plugin
+[17:55:47.955][INFO]: Successfully identified and loaded plugin immersiveengineering:ct_module
+[17:55:50.571][INFO]: The following mods have explicit CraftTweaker support through the default plugin:
+[17:55:50.575][INFO]: - 'crafttweaker' at version '9.1.213'
+[17:55:50.575][INFO]: - 'immersiveengineering' at version '1.18.2-8.4.0-161'
+[17:55:50.575][INFO]: - 'immersivepetroleum' at version '4.2.0-25'
+[17:55:50.575][INFO]: - 'mekanism' at version '10.2.5'
+[17:56:02.818][INFO]: Started loading scripts for loader 'mekanismcontent'
+[17:56:03.634][INFO]: Compiling and executing scripts
+[17:56:04.942][INFO]: Successfully initialized modules [mods, crafttweaker, expansions]
+[17:56:05.095][INFO]: Execution for loader 'mekanismcontent' completed successfully
+[17:56:05.095][INFO]: Registering 0 custom gases.
+[17:56:05.113][INFO]: Registering 0 custom infuse types.
+[17:56:05.132][INFO]: Registering 0 custom pigments.
+[17:56:05.142][INFO]: Registering 0 custom robit skins.
+[17:56:05.150][INFO]: Registering 0 custom slurries.
+[17:56:08.782][INFO]: Started loading scripts for loader 'initialize'
+[17:56:08.892][INFO]: Compiling and executing scripts
+[17:56:08.897][INFO]: Successfully initialized modules [crafttweaker, expansions]
+[17:56:08.944][INFO]: Execution for loader 'initialize' completed successfully
+[17:56:55.423][INFO]: Started loading scripts for loader 'tags'
+[17:56:55.458][INFO]: Compiling and executing scripts
+[17:56:55.470][INFO]: Successfully initialized modules [crafttweaker, expansions]
+[17:56:55.498][INFO]: Execution for loader 'tags' completed successfully
+[17:57:01.026][INFO]: Started loading scripts for loader 'crafttweaker'
+[17:57:01.081][INFO]: Compiling and executing scripts
+[17:57:01.400][INFO]: Successfully initialized modules [mods, crafttweaker, expansions]
+[17:57:01.435][INFO]: Execution for loader 'crafttweaker' completed successfully
